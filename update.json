@@ -1,0 +1,7 @@
+{
+  "versionName": "4.11",
+  "versionCode": 42,
+  "apkUrl": "https://github.com/astewart541-bit/anthony-cast-updates/releases/download/v4.11/AnthonyCast4K-v4.11.apk",
+  "sha256": "ca6e2694bd281b5bfa5ffbf52820fb3118123f57c26373deb5307157884a6e18",
+  "notes": "Full list completes every section, background + nightly loading, OTA updates, thumbnail correctness + cache-hit report, binary cache, faster everywhere."
+}
