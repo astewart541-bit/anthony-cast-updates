@@ -1,1 +1,1 @@
-{"versionName":"4.23","versionCode":54,"apkUrl":"https://github.com/astewart541-bit/anthony-cast-updates/releases/download/v4.23/AnthonyCast4K-v4.23.apk","sha256":"7847cc7963bc673f0c1fcd661bac1b48083aaa0a9465d474735100b03cf432d1","notes":"Club category fetch fix."}
+{"versionName":"4.24","versionCode":55,"apkUrl":"https://github.com/astewart541-bit/anthony-cast-updates/releases/download/v4.24/AnthonyCast4K-v4.24.apk","sha256":"8e10a24b87136b09c891c3e3b079bdfe2c2b1b79412af578bb98240fdefc9866","notes":"Speed audit: 250ms bulk pacing, 4 workers, no artwork blocking."}
