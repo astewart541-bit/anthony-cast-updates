@@ -1,1 +1,1 @@
-{"versionName":"4.16","versionCode":47,"apkUrl":"https://github.com/astewart541-bit/anthony-cast-updates/releases/download/v4.16/AnthonyCast4K-v4.16.apk","sha256":"57f68f38db0e50b434378663f7d5ec6d3552446219670124f9412bbc778c5d5f","notes":"Crash loop fix ultra-safe launch."}
+{"versionName":"4.17","versionCode":48,"apkUrl":"https://github.com/astewart541-bit/anthony-cast-updates/releases/download/v4.17/AnthonyCast4K-v4.17.apk","sha256":"3181c83fd303dc2e19966dd9a9ae806e4ae141c97a3377d90e1ab92772fd82bb","notes":"StackOverflow recursion caps load play isolation."}
