@@ -1,7 +1,8 @@
 {
-  "versionName": "4.43",
-  "versionCode": 74,
-  "apkUrl": "https://github.com/astewart541-bit/anthony-cast-updates/releases/download/v4.43/AnthonyCast4K-v4.43.apk",
-  "sha256": "26964e47cf95edc237e73f1476c84d85c4aa0230be8f3fad71dee29f70d5f2ef",
+  "versionName": "4.44",
+  "versionCode": 75,
+  "apkUrl": "https://github.com/astewart541-bit/anthony-cast-updates/releases/download/v4.44/AnthonyCast4K-v4.44.apk",
+  "sha256": "30604a4c6ea6435bdd0698653b60f872c1d0dd8aeac7b33f11084214aa936aad",
+  "size": 3904346,
   "notes": "Stuck-session naming, EPG verdict, XC link variant, error dedupe"
 }
