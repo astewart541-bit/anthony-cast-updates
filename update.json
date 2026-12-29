@@ -1,7 +1,7 @@
 {
-  "versionName": "4.32",
-  "versionCode": 63,
-  "apkUrl": "https://github.com/astewart541-bit/anthony-cast-updates/releases/download/v4.32/AnthonyCast4K-v4.32.apk",
-  "sha256": "ccecc239a4bc7ee568151e7b88e72352d09cc50d0856c443a74d59b352ff3c6f",
-  "notes": "Empty-category truth matrix, portal-order lists, browser-style portal cookies, background guide refresh, 300MB artwork cache, menu cleanup"
+  "versionName": "4.33",
+  "versionCode": 64,
+  "apkUrl": "https://github.com/astewart541-bit/anthony-cast-updates/releases/download/v4.33/AnthonyCast4K-v4.33.apk",
+  "sha256": "e27f7c9b35030a1cb9f50dfab0d15b10c41c909755ebb254504ecdcb2ec01288",
+  "notes": "Lazy series episodes, guide catch-up, portal messages, favourites sync, session recovery"
 }
