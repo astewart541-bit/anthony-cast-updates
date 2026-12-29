@@ -1,8 +1,8 @@
 {
-  "versionName": "4.47",
-  "versionCode": 78,
-  "apkUrl": "https://github.com/astewart541-bit/anthony-cast-updates/releases/download/v4.47/AnthonyCast4K-v4.47.apk",
-  "sha256": "1e9dd38a715c85982c6b35789ee5d48596b78b14cf7c78aa6200f83f46b8f742",
+  "versionName": "4.48",
+  "versionCode": 79,
+  "apkUrl": "https://github.com/astewart541-bit/anthony-cast-updates/releases/download/v4.48/AnthonyCast4K-v4.48.apk",
+  "sha256": "1f7241280aa23c9e12a8d5d8463055277118c7dc8ef228e3a0dd00191f75e8bf",
   "size": 3908442,
-  "notes": "Launch crash fix: serialized startup, batched poster warming, catalog-save guard"
+  "notes": "Crash-pause self-heal + banner shows stuck loads with Resume"
 }
