@@ -1,7 +1,7 @@
 {
-  "versionName": "4.39",
-  "versionCode": 70,
-  "apkUrl": "https://github.com/astewart541-bit/anthony-cast-updates/releases/download/v4.39/AnthonyCast4K-v4.39.apk",
-  "sha256": "19dcdbb7f84b4a5e37897dbd07535b62a2820196fa9673bc71bf829d761e45f7",
-  "notes": "Look pass, focus fix, Settings & info hub, deep scan v2, fundamentals fixes"
+  "versionName": "4.40",
+  "versionCode": 71,
+  "apkUrl": "https://github.com/astewart541-bit/anthony-cast-updates/releases/download/v4.40/AnthonyCast4K-v4.40.apk",
+  "sha256": "2f46ee6d178068a5dd19aa188286273f7b36607b85bf0ff46233314d2a97a403",
+  "notes": "Home rows only, sidebar doors, deep scan v2.1"
 }
