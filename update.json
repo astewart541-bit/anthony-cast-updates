@@ -4,5 +4,5 @@
   "apkUrl": "https://github.com/astewart541-bit/anthony-cast-updates/releases/download/v4.44/AnthonyCast4K-v4.44.apk",
   "sha256": "30604a4c6ea6435bdd0698653b60f872c1d0dd8aeac7b33f11084214aa936aad",
   "size": 3904346,
-  "notes": "Stuck-session naming, EPG verdict, XC link variant, error dedupe"
+  "notes": "Warning cleanup, auto-purge of misrecorded crash entries, self-unsticking populate load"
 }
