@@ -1,7 +1,7 @@
 {
-  "versionName": "4.37",
-  "versionCode": 68,
-  "apkUrl": "https://github.com/astewart541-bit/anthony-cast-updates/releases/download/v4.37/AnthonyCast4K-v4.37.apk",
-  "sha256": "618b295c92f87f9145c009872deeea20d4bb9d96bbeb25fc41a9571b6e641fee",
-  "notes": "Archive browser, EPG offset, recording rules, TMDB; error fixes E1/E2/E3"
+  "versionName": "4.38",
+  "versionCode": 69,
+  "apkUrl": "https://github.com/astewart541-bit/anthony-cast-updates/releases/download/v4.38/AnthonyCast4K-v4.38.apk",
+  "sha256": "387bc8fade0ff4f699fc1421f986ba31fc3f1fb933a1ccdaa12b2cb3f3293a5e",
+  "notes": "Subtitle repair, live buffer ring, episode-list fix, per-channel memory"
 }
