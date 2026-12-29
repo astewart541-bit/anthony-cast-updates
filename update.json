@@ -1,7 +1,7 @@
 {
-  "versionName": "4.34",
-  "versionCode": 65,
-  "apkUrl": "https://github.com/astewart541-bit/anthony-cast-updates/releases/download/v4.34/AnthonyCast4K-v4.34.apk",
-  "sha256": "04e311369bb166a3fe4779ac10c4283ea9a5e5e1e7932cc180295697e6bbb8ad",
-  "notes": "Subtitles + OpenSubtitles, in-player episodes, portal parental flags, Portal deep scan"
+  "versionName": "4.35",
+  "versionCode": 66,
+  "apkUrl": "https://github.com/astewart541-bit/anthony-cast-updates/releases/download/v4.35/AnthonyCast4K-v4.35.apk",
+  "sha256": "a871936e3dd917b4c4ab2e3615ce021c29318ab3a38f5fef96e66f60cf5a4fee",
+  "notes": "Guide marks, VOD metadata, volume correction, recording flags, alternate streams"
 }
