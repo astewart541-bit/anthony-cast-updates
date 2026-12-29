@@ -1,7 +1,7 @@
 {
-  "versionName": "4.35",
-  "versionCode": 66,
-  "apkUrl": "https://github.com/astewart541-bit/anthony-cast-updates/releases/download/v4.35/AnthonyCast4K-v4.35.apk",
-  "sha256": "a871936e3dd917b4c4ab2e3615ce021c29318ab3a38f5fef96e66f60cf5a4fee",
-  "notes": "Guide marks, VOD metadata, volume correction, recording flags, alternate streams"
+  "versionName": "4.36",
+  "versionCode": 67,
+  "apkUrl": "https://github.com/astewart541-bit/anthony-cast-updates/releases/download/v4.36/AnthonyCast4K-v4.36.apk",
+  "sha256": "e4da88d6529ed5689461e2c7fd7a7c99d0ec3734d75569c2a6c90cbe5b60488f",
+  "notes": "Diagnostics on Account + app menu; Home groups render fix"
 }
