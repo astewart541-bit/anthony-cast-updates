@@ -1,7 +1,7 @@
 {
-  "versionName": "4.41",
-  "versionCode": 72,
-  "apkUrl": "https://github.com/astewart541-bit/anthony-cast-updates/releases/download/v4.41/AnthonyCast4K-v4.41.apk",
-  "sha256": "ee0ac0dd6f4dd8897d65317054de38a918b0580fde57c216e04b9ac49f41ae02",
-  "notes": "Per-portal certificate trust switch, load failures are not crashes"
+  "versionName": "4.42",
+  "versionCode": 73,
+  "apkUrl": "https://github.com/astewart541-bit/anthony-cast-updates/releases/download/v4.42/AnthonyCast4K-v4.42.apk",
+  "sha256": "976e3ae68d6f52f18b90ff491a8febfe80e96822dd185a02ab6b5b7048bd43ea",
+  "notes": "Portal deep dive mode"
 }
