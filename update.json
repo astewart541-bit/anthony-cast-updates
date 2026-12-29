@@ -1,8 +1,8 @@
 {
-  "versionName": "4.46",
-  "versionCode": 77,
-  "apkUrl": "https://github.com/astewart541-bit/anthony-cast-updates/releases/download/v4.46/AnthonyCast4K-v4.46.apk",
-  "sha256": "f88cfe8c93abe49418bba5bd11b84570a1e0b3e2e8a7b253aef8bca786ef4768",
+  "versionName": "4.47",
+  "versionCode": 78,
+  "apkUrl": "https://github.com/astewart541-bit/anthony-cast-updates/releases/download/v4.47/AnthonyCast4K-v4.47.apk",
+  "sha256": "1e9dd38a715c85982c6b35789ee5d48596b78b14cf7c78aa6200f83f46b8f742",
   "size": 3908442,
-  "notes": "Lazy series playback fix + auto-load home posters"
+  "notes": "Launch crash fix: serialized startup, batched poster warming, catalog-save guard"
 }
