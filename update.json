@@ -1,7 +1,7 @@
 {
-  "versionName": "4.33",
-  "versionCode": 64,
-  "apkUrl": "https://github.com/astewart541-bit/anthony-cast-updates/releases/download/v4.33/AnthonyCast4K-v4.33.apk",
-  "sha256": "e27f7c9b35030a1cb9f50dfab0d15b10c41c909755ebb254504ecdcb2ec01288",
-  "notes": "Lazy series episodes, guide catch-up, portal messages, favourites sync, session recovery"
+  "versionName": "4.34",
+  "versionCode": 65,
+  "apkUrl": "https://github.com/astewart541-bit/anthony-cast-updates/releases/download/v4.34/AnthonyCast4K-v4.34.apk",
+  "sha256": "04e311369bb166a3fe4779ac10c4283ea9a5e5e1e7932cc180295697e6bbb8ad",
+  "notes": "Subtitles + OpenSubtitles, in-player episodes, portal parental flags, Portal deep scan"
 }
