@@ -1,8 +1,8 @@
 {
-  "versionName": "4.45",
-  "versionCode": 76,
-  "apkUrl": "https://github.com/astewart541-bit/anthony-cast-updates/releases/download/v4.45/AnthonyCast4K-v4.45.apk",
-  "sha256": "f8de4078da957fb926c76f05cc9c4c710b6c49edfdb2076b980aa7da26eaab25",
-  "size": 3904346,
-  "notes": "Honest numbers on the populate banner"
+  "versionName": "4.46",
+  "versionCode": 77,
+  "apkUrl": "https://github.com/astewart541-bit/anthony-cast-updates/releases/download/v4.46/AnthonyCast4K-v4.46.apk",
+  "sha256": "f88cfe8c93abe49418bba5bd11b84570a1e0b3e2e8a7b253aef8bca786ef4768",
+  "size": 3908442,
+  "notes": "Lazy series playback fix + auto-load home posters"
 }
