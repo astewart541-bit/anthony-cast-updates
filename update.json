@@ -1,1 +1,7 @@
-{"versionName":"4.31","versionCode":62,"apkUrl":"https://github.com/astewart541-bit/anthony-cast-updates/releases/download/v4.31/AnthonyCast4K-v4.31.apk","sha256":"d092db0bbdc12842bf118b2832dbc6344c53cfab10580a5e2a3c69d2354b1a8a","notes":"Populate speed: 4 workers, finished categories skipped, smallest first."}
+{
+  "versionName": "4.32",
+  "versionCode": 63,
+  "apkUrl": "https://github.com/astewart541-bit/anthony-cast-updates/releases/download/v4.32/AnthonyCast4K-v4.32.apk",
+  "sha256": "ccecc239a4bc7ee568151e7b88e72352d09cc50d0856c443a74d59b352ff3c6f",
+  "notes": "Empty-category truth matrix, portal-order lists, browser-style portal cookies, background guide refresh, 300MB artwork cache, menu cleanup"
+}
