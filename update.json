@@ -1,8 +1,8 @@
 {
-  "versionName": "4.44",
-  "versionCode": 75,
-  "apkUrl": "https://github.com/astewart541-bit/anthony-cast-updates/releases/download/v4.44/AnthonyCast4K-v4.44.apk",
-  "sha256": "30604a4c6ea6435bdd0698653b60f872c1d0dd8aeac7b33f11084214aa936aad",
+  "versionName": "4.45",
+  "versionCode": 76,
+  "apkUrl": "https://github.com/astewart541-bit/anthony-cast-updates/releases/download/v4.45/AnthonyCast4K-v4.45.apk",
+  "sha256": "f8de4078da957fb926c76f05cc9c4c710b6c49edfdb2076b980aa7da26eaab25",
   "size": 3904346,
-  "notes": "Warning cleanup, auto-purge of misrecorded crash entries, self-unsticking populate load"
+  "notes": "Honest numbers on the populate banner"
 }
