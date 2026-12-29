@@ -1,7 +1,7 @@
 {
-  "versionName": "4.38",
-  "versionCode": 69,
-  "apkUrl": "https://github.com/astewart541-bit/anthony-cast-updates/releases/download/v4.38/AnthonyCast4K-v4.38.apk",
-  "sha256": "387bc8fade0ff4f699fc1421f986ba31fc3f1fb933a1ccdaa12b2cb3f3293a5e",
-  "notes": "Subtitle repair, live buffer ring, episode-list fix, per-channel memory"
+  "versionName": "4.39",
+  "versionCode": 70,
+  "apkUrl": "https://github.com/astewart541-bit/anthony-cast-updates/releases/download/v4.39/AnthonyCast4K-v4.39.apk",
+  "sha256": "19dcdbb7f84b4a5e37897dbd07535b62a2820196fa9673bc71bf829d761e45f7",
+  "notes": "Look pass, focus fix, Settings & info hub, deep scan v2, fundamentals fixes"
 }
